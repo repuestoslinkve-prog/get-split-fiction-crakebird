@@ -200,7 +200,7 @@ Use the button in the Quick Start section.
 
 ---
 
-*Split Fiction · Updated 2026-12-05 · Shared under the MIT License*
+*Split Fiction · Updated 2026-12-06 · Shared under the MIT License*
 
 
-*Last updated: 2026-12-05*
+*Last updated: 2026-12-06*
